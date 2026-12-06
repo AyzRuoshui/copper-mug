@@ -1,0 +1,19 @@
+# Gno / gnoweb local state
+.gno/
+*.pass
+*.pem
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local build output
+/dist/
+/tmp/
+*.log
