@@ -9,10 +9,25 @@ patron, every patron gets a purse of copper, and the house game is a round of tw
 - **Live realm (Onyx testnet):** <https://onyx.testnets.gno.land/r/g1j2s4dxfg0emfn0jnduh2r7pafmzuqs02c4es2s/coppermug>
 - **Realm path:** `gno.land/r/g1j2s4dxfg0emfn0jnduh2r7pafmzuqs02c4es2s/coppermug`
 - **Chain:** Onyx (`onyx-1`), Gno v1.8.1
-- **Demo video:** [`docs/demo.mp4`](docs/demo.mp4)
+- **Demo video:** [`docs/demo.mp4`](docs/demo.mp4) (2:39, no audio — terminal + live gnoweb)
 - **Language:** 100% Gno — no off-chain backend, no oracle, no admin keys.
 
 ![The Copper Mug home page on Onyx](docs/home.png)
+
+## Demo
+
+The video walks through one complete night at the Mug: `EnterTavern → WorkShift → BuyAle →
+PlayBones → GiftAle → PlayBones`, then the resulting patron page, Hall of Fame, house rules and
+tavern log. Everything shown is read back from Onyx; no mock data.
+
+[![Watch the demo](docs/demo-poster.png)](docs/demo.mp4)
+
+| Page | Screenshot |
+| --- | --- |
+| Patron ledger | ![Patron page](docs/patron.png) |
+| Hall of Fame | ![Hall of Fame](docs/hall.png) |
+| House rules | ![House rules](docs/rules.png) |
+| Tavern log | ![Tavern log](docs/log.png) |
 
 ## Why it is fun
 
@@ -147,6 +162,9 @@ is included, allow a block or two for gnoweb's package cache before the realm re
 
 - Deployment tx: `xsVsUrBBZLgQqGqaSOU6Hacl+PUZpZt2HnH1g6mXLts=` (height 1,669,025)
 - First call tx: `iTJ1pF/RQz4rPGmiSwubdEp8jDoe/z3H7NlpnzNp3aw=` (height 1,669,048)
+
+The full receipt, RPC verification commands and deployment notes are in
+[`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
 ## Roadmap
 
